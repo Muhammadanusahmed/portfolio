@@ -531,16 +531,6 @@ export default function Portfolio() {
                 </Reveal>
               ))}
             </div>
-            <Reveal>
-              <div className="languages">
-                <span className="mini-label">{t(education.languagesTitle)}</span>
-                {education.languages.map((l) => (
-                  <span key={l.en} className="lang-chip">
-                    {t(l)}
-                  </span>
-                ))}
-              </div>
-            </Reveal>
           </div>
         </section>
 

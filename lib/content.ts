@@ -215,8 +215,8 @@ export const projects = {
         ur: "کرپٹو مارکیٹ کو چوبیس گھنٹے ہاتھ سے دیکھنا ممکن نہیں۔",
       },
       solution: {
-        en: "An automated trading workflow built on Freqtrade, taken from a local Docker dry-run to a Linux cloud server.",
-        ur: "Freqtrade پر بنایا گیا خودکار ٹریڈنگ ورک فلو، جسے لوکل Docker ڈرائی رن سے لینکس کلاؤڈ سرور تک پہنچایا۔",
+        en: "A custom automated trading bot I built from scratch and deployed on a Linux cloud server.",
+        ur: "ایک کسٹم خودکار ٹریڈنگ بوٹ جو میں نے شروع سے خود بنایا اور لینکس کلاؤڈ سرور پر ڈیپلائے کیا۔",
       },
       bullets: [
         {
@@ -232,7 +232,7 @@ export const projects = {
           ur: "مارکیٹ اینالیسس، رسک مینجمنٹ، اسٹاپ لاس اور الرٹس کے لیے ڈیزائن کیا گیا",
         },
       ],
-      tags: ["Python", "Freqtrade", "Docker", "Oracle Cloud", "Ubuntu", "Tailscale"],
+      tags: ["Python", "Oracle Cloud", "Ubuntu", "Linux", "SSH", "Tailscale"],
       repo: "https://github.com/Muhammadanusahmed/trading_bot",
     },
     {
@@ -270,13 +270,13 @@ export const projects = {
         ur: "کلاؤڈ AI اسسٹنٹس کو انٹرنیٹ چاہیے اور ڈیٹا ڈیوائس سے باہر جاتا ہے۔",
       },
       solution: {
-        en: "My own Claude-style offline assistant on an i5 6th-gen laptop with 8 GB RAM and no GPU. Chat works today; more features are in development.",
-        ur: "میرا اپنا Claude جیسا آف لائن اسسٹنٹ، جو بغیر GPU کے 8 GB RAM والے i5 لیپ ٹاپ پر چلتا ہے۔ چیٹ ابھی کام کرتی ہے؛ باقی فیچرز پر کام جاری ہے۔",
+        en: "My own Claude-style offline assistant that runs a 2B model at usable speed on an old laptop with no GPU. Chat works today; more features are in development.",
+        ur: "میرا اپنا Claude جیسا آف لائن اسسٹنٹ، جو بغیر GPU کے پرانے لیپ ٹاپ پر 2B ماڈل اچھی رفتار سے چلاتا ہے۔ چیٹ ابھی کام کرتی ہے؛ باقی فیچرز پر کام جاری ہے۔",
       },
       bullets: [
         {
-          en: "Moved from Ollama to llama.cpp on Ubuntu for speed; tested Qwen3 8B, Qwen3 4B and Qwen3.5 2B",
-          ur: "رفتار کے لیے Ollama سے Ubuntu پر llama.cpp پر منتقل کیا؛ Qwen3 8B، Qwen3 4B اور Qwen3.5 2B ٹیسٹ کیے",
+          en: "Switched from Ollama to llama.cpp on Ubuntu, so Qwen3.5 2B now runs at usable speed on the old laptop",
+          ur: "Ollama سے Ubuntu پر llama.cpp پر منتقل کیا، جس سے Qwen3.5 2B اب پرانے لیپ ٹاپ پر اچھی رفتار سے چلتا ہے",
         },
         {
           en: "Web UI with streaming, stop, message edit, light/dark mode, model switcher and saved feedback",
@@ -349,17 +349,17 @@ export const experience = {
     },
     {
       company: "The Ridgeline",
-      role: { en: "Customer & Data Support", ur: "کسٹمر اور ڈیٹا سپورٹ" },
+      role: { en: "Lead Generation Agent", ur: "لیڈ جنریشن ایجنٹ" },
       period: { en: "Jul 2025", ur: "جولائی 2025" },
       type: { en: "Contract", ur: "کنٹریکٹ" },
       bullets: [
         {
-          en: "Handled client calls and communication in a call-centre environment",
-          ur: "کال سینٹر ماحول میں کلائنٹ کالز اور رابطہ سنبھالا",
+          en: "Spoke with prospects on calls and identified interested leads",
+          ur: "کالز پر ممکنہ کسٹمرز سے بات کی اور دلچسپی رکھنے والی لیڈز نکالیں",
         },
         {
-          en: "Updated and maintained customer data and records",
-          ur: "کسٹمر ڈیٹا اور ریکارڈ اپ ڈیٹ اور برقرار رکھے",
+          en: "Handed qualified leads over live to senior agents to close",
+          ur: "تیار لیڈز کو ڈیل مکمل کرنے کے لیے فوراً سینئر ایجنٹس کے حوالے کیا",
         },
       ],
     },
@@ -388,17 +388,17 @@ export const experience = {
     },
     {
       company: "Iflogics",
-      role: { en: "Customer & Data Support", ur: "کسٹمر اور ڈیٹا سپورٹ" },
+      role: { en: "Lead Generation Agent", ur: "لیڈ جنریشن ایجنٹ" },
       period: { en: "Dec 2023 – Jan 2024", ur: "دسمبر 2023 – جنوری 2024" },
       type: { en: "Contract", ur: "کنٹریکٹ" },
       bullets: [
         {
-          en: "Supported clients over the phone with clear, professional communication",
-          ur: "فون پر کلائنٹس کو واضح اور پیشہ ورانہ انداز میں سپورٹ فراہم کی",
+          en: "Made calls to potential customers with clear, professional communication",
+          ur: "ممکنہ کسٹمرز کو واضح اور پیشہ ورانہ انداز میں کالز کیں",
         },
         {
-          en: "Recorded call and customer details accurately in the system",
-          ur: "کال اور کسٹمر کی تفصیلات سسٹم میں درست طریقے سے درج کیں",
+          en: "Qualified interested leads and transferred them to senior agents for closing",
+          ur: "دلچسپی رکھنے والی لیڈز کو پرکھا اور ڈیل کے لیے سینئر ایجنٹس کو منتقل کیا",
         },
       ],
     },
@@ -475,10 +475,10 @@ export const education = {
         ur: "گورنر ہاؤس IT انیشیٹو (GIAIC)",
       },
       detail: {
-        en: "Web & AI coursework: HTML, CSS, JavaScript, TypeScript, Next.js, Python. Scored ~86% in the 2nd semester.",
-        ur: "ویب اور AI کورس ورک: HTML، CSS، JavaScript، TypeScript، Next.js، Python۔ دوسرے سمسٹر میں تقریباً 86% نمبر۔",
+        en: "Completed two semesters of Web & AI coursework: HTML, CSS, JavaScript, TypeScript, Next.js, Python. Scored ~86% in the 2nd semester. This is where my coding journey began.",
+        ur: "ویب اور AI کورس ورک کے دو سمسٹر مکمل کیے: HTML، CSS، JavaScript، TypeScript، Next.js، Python۔ دوسرے سمسٹر میں تقریباً 86% نمبر۔ میرے کوڈنگ کے سفر کا آغاز یہیں سے ہوا۔",
       },
-      period: { en: "Ongoing", ur: "جاری" },
+      period: { en: "2024 · 2 semesters", ur: "2024 · 2 سمسٹر" },
     },
     {
       title: { en: "Intermediate of Commerce (I.Com)", ur: "انٹرمیڈیٹ آف کامرس (I.Com)" },
