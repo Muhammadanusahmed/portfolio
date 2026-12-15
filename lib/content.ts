@@ -366,7 +366,7 @@ export const experience = {
     {
       company: "Dressline Fabrics",
       role: { en: "Inventory Controller", ur: "انوینٹری کنٹرولر" },
-      period: { en: "Sep 2024 – Jun 2025", ur: "ستمبر 2024 – جون 2025" },
+      period: { en: "Oct 2024 – Jun 2025", ur: "اکتوبر 2024 – جون 2025" },
       bullets: [
         {
           en: "Tracked daily stock movement across multiple fabric categories",
@@ -389,7 +389,7 @@ export const experience = {
     {
       company: "Iflogics",
       role: { en: "Lead Generation Agent", ur: "لیڈ جنریشن ایجنٹ" },
-      period: { en: "Dec 2023 – Jan 2024", ur: "دسمبر 2023 – جنوری 2024" },
+      period: { en: "Apr 2024 – Jun 2024", ur: "اپریل 2024 – جون 2024" },
       type: { en: "Contract", ur: "کنٹریکٹ" },
       bullets: [
         {
@@ -405,7 +405,7 @@ export const experience = {
     {
       company: "Electric Accessories Shop",
       role: { en: "Business Manager", ur: "بزنس مینیجر" },
-      period: { en: "Apr 2020 – Nov 2023", ur: "اپریل 2020 – نومبر 2023" },
+      period: { en: "Jun 2020 – Nov 2023", ur: "جون 2020 – نومبر 2023" },
       bullets: [
         {
           en: "Managed inventory, purchasing and financial tracking for the business",
